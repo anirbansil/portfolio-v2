@@ -127,7 +127,7 @@
 
         <div class="relative mx-auto w-full max-w-sm lg:max-w-none">
           <div aria-hidden="true" class="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-br from-brand-500/30 to-accent-400/20 blur-2xl"></div>
-          <div class="relative overflow-hidden rounded-[2rem] border border-border bg-surface-2 shadow-2xl shadow-black/40">
+          <div class="relative overflow-hidden rounded-[2rem] border border-border bg-surface-2 shadow-2xl shadow-black/40" style="aspect-ratio: 4 / 5">
             <img src="img/main_photo.png" alt="Anirban Sil, Senior PHP / Web Developer" class="h-full w-full object-cover" />
           </div>
           <div class="absolute -bottom-6 -left-6 hidden rounded-2xl border border-border bg-surface-2/90 px-5 py-4 backdrop-blur sm:block">
@@ -457,8 +457,92 @@
           </div>
 
         </div>
+
+        <!-- Selected Work screenshots -->
+        <div class="reveal mt-20">
+          <h3 class="text-sm font-semibold uppercase tracking-wide text-brand-300"><i class="fa-solid fa-images"></i> Selected Work</h3>
+          <p class="mt-2 max-w-2xl text-body">A few live sites and platforms I've built for clients. Client details are kept confidential per client policy — screenshots only.</p>
+
+          <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/dcbs.jpg" data-title="DCBS — NGO &amp; Community Platform" data-desc="Site for Dhosa Chandaneswar Bratyajana Samity: program pages, impact stats, an interactive reach map, partner logos and a donor call-to-action.">
+              <div class="aspect-[16/10] overflow-hidden">
+                <img src="img/projects/dcbs.jpg" alt="DCBS NGO website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <h4 class="font-semibold text-heading">DCBS — NGO &amp; Community Platform</h4>
+                <p class="mt-1 text-sm text-muted">Programs, impact stats, partners and a donor CTA.</p>
+              </div>
+            </button>
+
+            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/amfi-wb.jpg" data-title="AMFI-WB — Industry Association Site" data-desc="Site for the Association of Microfinance Institutions, West Bengal: member directory, governance pages, events, sponsor showcase and a newsletter signup.">
+              <div class="aspect-[16/10] overflow-hidden">
+                <img src="img/projects/amfi-wb.jpg" alt="AMFI-WB association website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <h4 class="font-semibold text-heading">AMFI-WB — Industry Association Site</h4>
+                <p class="mt-1 text-sm text-muted">Members, governance, events and sponsor showcase.</p>
+              </div>
+            </button>
+
+            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/pathfinder.jpg" data-title="Pathfinder — EdTech Coaching Platform" data-desc="Coaching platform for JEE/NEET/board prep: program finder, mentor and topper highlights, live results counters, center locator and FAQ.">
+              <div class="aspect-[16/10] overflow-hidden">
+                <img src="img/projects/pathfinder.jpg" alt="Pathfinder coaching platform screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <h4 class="font-semibold text-heading">Pathfinder — EdTech Coaching Platform</h4>
+                <p class="mt-1 text-sm text-muted">Program finder, results counters and center locator.</p>
+              </div>
+            </button>
+
+            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/eco-world-craft.jpg" data-title="Eco World Craft — B2B Export Catalog" data-desc="Export catalog site for eco-friendly water hyacinth fiber products: product ranges, custom branding options and a WhatsApp quick-contact flow.">
+              <div class="aspect-[16/10] overflow-hidden">
+                <img src="img/projects/eco-world-craft.jpg" alt="Eco World Craft website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <h4 class="font-semibold text-heading">Eco World Craft — B2B Export Catalog</h4>
+                <p class="mt-1 text-sm text-muted">Product catalog with WhatsApp quick-contact flow.</p>
+              </div>
+            </button>
+
+            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/valueqwest.jpg" data-title="ValueQwest — Corporate Advisory Site" data-desc="Site for a supply chain advisory and training firm: service breakdown, client trust bar and testimonials for a global B2B audience.">
+              <div class="aspect-[16/10] overflow-hidden">
+                <img src="img/projects/valueqwest.jpg" alt="ValueQwest corporate website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <h4 class="font-semibold text-heading">ValueQwest — Corporate Advisory Site</h4>
+                <p class="mt-1 text-sm text-muted">Service breakdown with a global client trust bar.</p>
+              </div>
+            </button>
+
+            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/bas.jpg" data-title="Bengali Association Singapore — Community Portal" data-desc="Community association portal: events and Pujo pages, media coverage, membership signup and an online dues payment flow.">
+              <div class="aspect-[16/10] overflow-hidden">
+                <img src="img/projects/bas.jpg" alt="Bengali Association Singapore website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <h4 class="font-semibold text-heading">Bengali Association Singapore</h4>
+                <p class="mt-1 text-sm text-muted">Events, membership and online dues payment.</p>
+              </div>
+            </button>
+
+          </div>
+        </div>
       </div>
     </section>
+
+    <!-- Lightbox -->
+    <div id="work-lightbox" class="fixed inset-0 z-[100] hidden items-center justify-center bg-ink/90 p-4 backdrop-blur sm:p-8" role="dialog" aria-modal="true" aria-labelledby="work-lightbox-title">
+      <button type="button" id="work-lightbox-close" aria-label="Close" class="absolute right-4 top-4 grid h-10 w-10 place-items-center rounded-full border border-border bg-surface-2 text-heading sm:right-8 sm:top-8">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="max-h-full w-full max-w-3xl overflow-auto rounded-2xl border border-border bg-surface-2">
+        <img id="work-lightbox-img" src="" alt="" class="w-full" />
+        <div class="p-6">
+          <h3 id="work-lightbox-title" class="text-lg font-semibold text-heading"></h3>
+          <p id="work-lightbox-desc" class="mt-2 text-sm text-body"></p>
+        </div>
+      </div>
+    </div>
 
     <!-- Contact -->
     <section id="contact" class="border-t border-border py-24">

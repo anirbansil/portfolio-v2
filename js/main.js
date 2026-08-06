@@ -98,4 +98,41 @@
     }, 3200);
     roleEl.style.transition = "opacity 0.3s ease";
   }
+
+  // Work screenshot lightbox
+  var lightbox = document.getElementById("work-lightbox");
+  var lightboxImg = document.getElementById("work-lightbox-img");
+  var lightboxTitle = document.getElementById("work-lightbox-title");
+  var lightboxDesc = document.getElementById("work-lightbox-desc");
+  var lightboxClose = document.getElementById("work-lightbox-close");
+
+  function openLightbox(card) {
+    lightboxImg.src = card.getAttribute("data-full");
+    lightboxImg.alt = card.getAttribute("data-title") || "";
+    lightboxTitle.textContent = card.getAttribute("data-title") || "";
+    lightboxDesc.textContent = card.getAttribute("data-desc") || "";
+    lightbox.classList.remove("hidden");
+    lightbox.classList.add("flex");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    lightbox.classList.add("hidden");
+    lightbox.classList.remove("flex");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll(".work-card").forEach(function (card) {
+    card.addEventListener("click", function () { openLightbox(card); });
+  });
+
+  if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+  if (lightbox) {
+    lightbox.addEventListener("click", function (e) {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeLightbox();
+  });
 })();

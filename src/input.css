@@ -85,4 +85,13 @@
     opacity: 1;
     transform: translateY(0);
   }
+
+  .locked-thumb {
+    filter: blur(14px);
+    transform: scale(1.1);
+  }
+
+  .lightbox-locked {
+    filter: blur(24px);
+  }
 }

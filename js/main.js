@@ -102,15 +102,74 @@
   // Work screenshot lightbox
   var lightbox = document.getElementById("work-lightbox");
   var lightboxImg = document.getElementById("work-lightbox-img");
+  var lightboxImgWrap = document.getElementById("work-lightbox-imgwrap");
   var lightboxTitle = document.getElementById("work-lightbox-title");
   var lightboxDesc = document.getElementById("work-lightbox-desc");
+  var lightboxHint = document.getElementById("work-lightbox-hint");
   var lightboxClose = document.getElementById("work-lightbox-close");
+  var lightboxGate = document.getElementById("work-lightbox-gate");
+  var lightboxForm = document.getElementById("work-lightbox-form");
+  var lightboxPassword = document.getElementById("work-lightbox-password");
+  var lightboxError = document.getElementById("work-lightbox-error");
+
+  var PROTECTED_HASH = "a9f3b3bfc5a755909c04be823d6b23a673b7f56a92c91f33f245ecbc2aa9c79d";
+  var UNLOCK_KEY = "portfolioProtectedUnlocked";
+  var currentCard = null;
+
+  function isSessionUnlocked() {
+    try { return sessionStorage.getItem(UNLOCK_KEY) === "1"; } catch (e) { return false; }
+  }
+
+  function setSessionUnlocked() {
+    try { sessionStorage.setItem(UNLOCK_KEY, "1"); } catch (e) {}
+  }
+
+  async function sha256Hex(text) {
+    var buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return Array.prototype.map.call(new Uint8Array(buf), function (b) {
+      return b.toString(16).padStart(2, "0");
+    }).join("");
+  }
+
+  function unblurAllThumbs() {
+    document.querySelectorAll('.work-card[data-locked="true"]').forEach(function (card) {
+      var img = card.querySelector(".locked-thumb");
+      var badge = card.querySelector(".absolute.inset-0");
+      if (img) img.classList.remove("locked-thumb");
+      if (badge) badge.remove();
+    });
+  }
+
+  function showGate() {
+    lightboxGate.classList.remove("hidden");
+    lightboxGate.classList.add("flex");
+    lightboxImgWrap.classList.add("hidden");
+    lightboxHint.classList.add("hidden");
+    lightboxError.classList.add("hidden");
+    lightboxPassword.value = "";
+  }
+
+  function hideGate() {
+    lightboxGate.classList.add("hidden");
+    lightboxGate.classList.remove("flex");
+    lightboxImgWrap.classList.remove("hidden");
+    lightboxHint.classList.remove("hidden");
+  }
 
   function openLightbox(card) {
+    currentCard = card;
     lightboxImg.src = card.getAttribute("data-full");
     lightboxImg.alt = card.getAttribute("data-title") || "";
     lightboxTitle.textContent = card.getAttribute("data-title") || "";
     lightboxDesc.textContent = card.getAttribute("data-desc") || "";
+
+    var isLocked = card.getAttribute("data-locked") === "true";
+    if (isLocked && !isSessionUnlocked()) {
+      showGate();
+    } else {
+      hideGate();
+    }
+
     lightbox.classList.remove("hidden");
     lightbox.classList.add("flex");
     document.body.style.overflow = "hidden";
@@ -120,11 +179,32 @@
     lightbox.classList.add("hidden");
     lightbox.classList.remove("flex");
     document.body.style.overflow = "";
+    currentCard = null;
   }
 
   document.querySelectorAll(".work-card").forEach(function (card) {
     card.addEventListener("click", function () { openLightbox(card); });
   });
+
+  if (lightboxForm) {
+    lightboxForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var entered = lightboxPassword.value || "";
+      sha256Hex(entered).then(function (hash) {
+        if (hash === PROTECTED_HASH) {
+          setSessionUnlocked();
+          unblurAllThumbs();
+          hideGate();
+        } else {
+          lightboxError.classList.remove("hidden");
+          lightboxPassword.value = "";
+          lightboxPassword.focus();
+        }
+      });
+    });
+  }
+
+  if (isSessionUnlocked()) unblurAllThumbs();
 
   if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
   if (lightbox) {

@@ -86,12 +86,11 @@
     transform: translateY(0);
   }
 
-  .locked-thumb {
-    filter: blur(14px);
-    transform: scale(1.1);
+  .work-filter {
+    @apply rounded-full border border-border bg-surface-2 px-4 py-2 text-sm font-medium text-muted transition-colors hover:border-brand-400/50 hover:text-heading;
   }
 
-  .lightbox-locked {
-    filter: blur(24px);
+  .work-filter.is-active {
+    @apply border-brand-500 bg-brand-500 text-white;
   }
 }

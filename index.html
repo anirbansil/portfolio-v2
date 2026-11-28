@@ -1,882 +1,1811 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Anirban Sil — Senior PHP / Web Developer</title>
-  <meta name="description" content="Anirban Sil is a Senior PHP / Web Developer with 8+ years of experience building scalable applications with Laravel, WordPress, CodeIgniter, MySQL and REST APIs. Based in Kolkata, India — immediate joiner." />
-  <meta name="keywords" content="Anirban Sil, Senior PHP Developer, Laravel Developer, WordPress Developer, CodeIgniter, MySQL, REST API, Full Stack Developer, Kolkata" />
-  <meta name="author" content="Anirban Sil" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f1d'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='700' fill='%235a6bf5' text-anchor='middle'%3EAS%3C/text%3E%3C/svg%3E" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anirban Sil — Senior Software Engineer</title>
+    <meta
+      name="description"
+      content="Anirban Sil is a Senior PHP / Web Developer with 8+ years of experience building scalable applications with Laravel, WordPress, CodeIgniter, MySQL and REST APIs. Based in Kolkata, India — immediate joiner."
+    />
+    <meta
+      name="keywords"
+      content="Anirban Sil, Senior PHP Developer, Laravel Developer, WordPress Developer, CodeIgniter, MySQL, REST API, Full Stack Developer, Kolkata"
+    />
+    <meta name="author" content="Anirban Sil" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f1d'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='700' fill='%235a6bf5' text-anchor='middle'%3EAS%3C/text%3E%3C/svg%3E"
+    />
 
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Anirban Sil — Senior PHP / Web Developer" />
-  <meta property="og:description" content="8+ years building scalable PHP, Laravel &amp; WordPress applications. View my experience and projects." />
-  <meta property="og:image" content="img/main_photo.png" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Anirban Sil — Senior PHP / Web Developer"
+    />
+    <meta
+      property="og:description"
+      content="8+ years building scalable PHP, Laravel &amp; WordPress applications. View my experience and projects."
+    />
+    <meta property="og:image" content="img/main_photo.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/fontawesome/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/fontawesome/all.min.css" />
 
-  <link rel="stylesheet" href="css/style.css" />
-</head>
-<body class="bg-ink text-body antialiased">
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-ink text-body antialiased">
+    <!-- Skip link -->
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-full focus:bg-brand-500 focus:px-4 focus:py-2 focus:text-white"
+      >Skip to content</a
+    >
 
-  <!-- Skip link -->
-  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-full focus:bg-brand-500 focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
-
-  <!-- Nav -->
-  <header id="site-nav" class="fixed inset-x-0 top-0 z-50 border-b border-transparent transition-colors duration-300">
-    <div class="container-page flex h-20 items-center justify-between">
-      <a href="#home" class="text-lg font-bold tracking-tight text-heading">
-        Anirban<span class="gradient-text">.</span>Sil
-      </a>
-
-      <nav class="hidden items-center gap-8 lg:flex">
-        <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </nav>
-
-      <div class="hidden lg:block">
-        <a href="resume-anirban-sil.pdf" download class="btn-outline !py-2.5 !px-5 text-sm">
-          <i class="fa-solid fa-download"></i> Resume
+    <!-- Nav -->
+    <header
+      id="site-nav"
+      class="fixed inset-x-0 top-0 z-50 border-b border-transparent transition-colors duration-300"
+    >
+      <div class="container-page flex h-20 items-center justify-between">
+        <a href="#home" class="text-lg font-bold tracking-tight text-heading">
+          Anirban<span class="gradient-text">.</span>Sil
         </a>
+
+        <nav class="hidden items-center gap-8 lg:flex">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="hidden lg:block">
+          <a
+            href="resume-anirban-sil.pdf"
+            download
+            class="btn-outline !py-2.5 !px-5 text-sm"
+          >
+            <i class="fa-solid fa-download"></i> Resume
+          </a>
+        </div>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          class="grid h-10 w-10 place-items-center rounded-full border border-border text-heading lg:hidden"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
       </div>
 
-      <button id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" class="grid h-10 w-10 place-items-center rounded-full border border-border text-heading lg:hidden">
-        <i class="fa-solid fa-bars"></i>
-      </button>
-    </div>
-
-    <!-- Mobile menu -->
-    <div id="mobile-menu" class="hidden lg:hidden">
-      <nav class="container-page flex flex-col gap-1 border-t border-border bg-surface/95 py-4 backdrop-blur">
-        <a href="#about" class="nav-link rounded-lg px-3 py-3">About</a>
-        <a href="#skills" class="nav-link rounded-lg px-3 py-3">Skills</a>
-        <a href="#experience" class="nav-link rounded-lg px-3 py-3">Experience</a>
-        <a href="#projects" class="nav-link rounded-lg px-3 py-3">Projects</a>
-        <a href="#contact" class="nav-link rounded-lg px-3 py-3">Contact</a>
-        <a href="resume-anirban-sil.pdf" download class="btn-primary mt-2 justify-center">
-          <i class="fa-solid fa-download"></i> Download Resume
-        </a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-
-    <!-- Hero -->
-    <section id="home" class="relative overflow-hidden pt-40 pb-24 sm:pt-48 sm:pb-32">
-      <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
-        <div class="absolute -top-32 left-1/2 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-brand-600/20 blur-[120px]"></div>
-        <div class="absolute bottom-0 right-0 h-96 w-96 rounded-full bg-accent-500/10 blur-[100px]"></div>
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="hidden lg:hidden">
+        <nav
+          class="container-page flex flex-col gap-1 border-t border-border bg-surface/95 py-4 backdrop-blur"
+        >
+          <a href="#about" class="nav-link rounded-lg px-3 py-3">About</a>
+          <a href="#skills" class="nav-link rounded-lg px-3 py-3">Skills</a>
+          <a href="#experience" class="nav-link rounded-lg px-3 py-3"
+            >Experience</a
+          >
+          <a href="#projects" class="nav-link rounded-lg px-3 py-3">Projects</a>
+          <a href="#contact" class="nav-link rounded-lg px-3 py-3">Contact</a>
+          <a
+            href="resume-anirban-sil.pdf"
+            download
+            class="btn-primary mt-2 justify-center"
+          >
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+        </nav>
       </div>
+    </header>
 
-      <div class="container-page grid items-center gap-16 lg:grid-cols-[1.1fr_0.9fr]">
-        <div>
-          <span class="section-eyebrow">
-            <span class="relative flex h-2 w-2">
-              <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent-400 opacity-75"></span>
-              <span class="relative inline-flex h-2 w-2 rounded-full bg-accent-400"></span>
+    <main id="main">
+      <!-- Hero -->
+      <section
+        id="home"
+        class="relative overflow-hidden pt-40 pb-24 sm:pt-48 sm:pb-32"
+      >
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute inset-0 -z-10"
+        >
+          <div
+            class="absolute -top-32 left-1/2 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-brand-600/20 blur-[120px]"
+          ></div>
+          <div
+            class="absolute bottom-0 right-0 h-96 w-96 rounded-full bg-accent-500/10 blur-[100px]"
+          ></div>
+        </div>
+
+        <div
+          class="container-page grid items-center gap-16 lg:grid-cols-[1.1fr_0.9fr]"
+        >
+          <div>
+            <span class="section-eyebrow">
+              <span class="relative flex h-2 w-2">
+                <span
+                  class="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent-400 opacity-75"
+                ></span>
+                <span
+                  class="relative inline-flex h-2 w-2 rounded-full bg-accent-400"
+                ></span>
+              </span>
+              Immediate Joiner · Open to Opportunities
             </span>
-            Immediate Joiner · Open to Opportunities
-          </span>
 
-          <h1 class="mt-6 text-4xl font-bold leading-tight tracking-tight text-heading sm:text-5xl lg:text-6xl">
-            Hi, I'm Anirban Sil —
-            <span class="gradient-text">Senior PHP &amp; Web Developer</span>
-          </h1>
+            <h1
+              class="mt-6 text-4xl font-bold leading-tight tracking-tight text-heading sm:text-5xl lg:text-6xl"
+            >
+              Hi, I'm Anirban Sil —
+              <span class="gradient-text">Senior PHP &amp; Web Developer</span>
+            </h1>
 
-          <p class="mt-4 h-8 text-lg font-medium text-brand-200 sm:text-xl">
-            <span id="role-rotator">Laravel &amp; WordPress Expert</span>
-          </p>
+            <p class="mt-4 h-8 text-lg font-medium text-brand-200 sm:text-xl">
+              <span id="role-rotator">Laravel &amp; WordPress Expert</span>
+            </p>
 
-          <p class="mt-6 max-w-xl text-base leading-relaxed text-body sm:text-lg">
-            8+ years of full-stack web development building scalable backend systems and custom applications with
-            <strong class="text-heading">Core PHP, Laravel, CodeIgniter, WordPress, MySQL</strong> and RESTful APIs —
-            now accelerated with AI-assisted engineering workflows (Cursor AI, GitHub Copilot, Claude, ChatGPT) to ship faster without cutting corners.
-          </p>
+            <p
+              class="mt-6 max-w-xl text-base leading-relaxed text-body sm:text-lg"
+            >
+              8+ years of full-stack web development building scalable backend
+              systems and custom applications with
+              <strong class="text-heading"
+                >Core PHP, Laravel, CodeIgniter, WordPress, MySQL</strong
+              >
+              and RESTful APIs — now accelerated with AI-assisted engineering
+              workflows (Cursor AI, GitHub Copilot, Claude, ChatGPT) to ship
+              faster without cutting corners.
+            </p>
 
-          <div class="mt-8 flex flex-wrap items-center gap-4">
-            <a href="#projects" class="btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
-            <a href="#contact" class="btn-outline">Get In Touch</a>
+            <div class="mt-8 flex flex-wrap items-center gap-4">
+              <a href="#projects" class="btn-primary"
+                >View My Work <i class="fa-solid fa-arrow-right"></i
+              ></a>
+              <a href="#contact" class="btn-outline">Get In Touch</a>
+            </div>
+
+            <dl
+              class="mt-14 grid max-w-lg grid-cols-3 gap-6 border-t border-border pt-8"
+            >
+              <div>
+                <dt class="sr-only">Years of experience</dt>
+                <dd class="text-3xl font-bold text-heading">8+</dd>
+                <dd class="mt-1 text-sm text-muted">Years Experience</dd>
+              </div>
+              <div>
+                <dt class="sr-only">Companies</dt>
+                <dd class="text-3xl font-bold text-heading">5</dd>
+                <dd class="mt-1 text-sm text-muted">Companies</dd>
+              </div>
+              <div>
+                <dt class="sr-only">Core technologies</dt>
+                <dd class="text-3xl font-bold text-heading">20+</dd>
+                <dd class="mt-1 text-sm text-muted">Core Technologies</dd>
+              </div>
+            </dl>
           </div>
 
-          <dl class="mt-14 grid max-w-lg grid-cols-3 gap-6 border-t border-border pt-8">
-            <div>
-              <dt class="sr-only">Years of experience</dt>
-              <dd class="text-3xl font-bold text-heading">8+</dd>
-              <dd class="mt-1 text-sm text-muted">Years Experience</dd>
+          <div class="relative mx-auto w-full max-w-sm lg:max-w-none">
+            <div
+              aria-hidden="true"
+              class="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-br from-brand-500/30 to-accent-400/20 blur-2xl"
+            ></div>
+            <div
+              class="relative overflow-hidden rounded-[2rem] border border-border bg-surface-2 shadow-2xl shadow-black/40"
+              style="aspect-ratio: 4 / 5"
+            >
+              <img
+                src="img/main_photo.png"
+                alt="Anirban Sil, Senior PHP / Web Developer"
+                class="h-full w-full object-cover"
+              />
             </div>
-            <div>
-              <dt class="sr-only">Companies</dt>
-              <dd class="text-3xl font-bold text-heading">5</dd>
-              <dd class="mt-1 text-sm text-muted">Companies</dd>
+            <div
+              class="absolute -bottom-6 -left-6 hidden rounded-2xl border border-border bg-surface-2/90 px-5 py-4 backdrop-blur sm:block"
+            >
+              <p class="text-sm font-semibold text-heading">
+                <i class="fa-solid fa-location-dot text-brand-400"></i> Kolkata,
+                India
+              </p>
+              <p class="text-xs text-muted">Available Immediately</p>
             </div>
-            <div>
-              <dt class="sr-only">Core technologies</dt>
-              <dd class="text-3xl font-bold text-heading">20+</dd>
-              <dd class="mt-1 text-sm text-muted">Core Technologies</dd>
-            </div>
-          </dl>
+          </div>
         </div>
+      </section>
 
-        <div class="relative mx-auto w-full max-w-sm lg:max-w-none">
-          <div aria-hidden="true" class="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-br from-brand-500/30 to-accent-400/20 blur-2xl"></div>
-          <div class="relative overflow-hidden rounded-[2rem] border border-border bg-surface-2 shadow-2xl shadow-black/40" style="aspect-ratio: 4 / 5">
-            <img src="img/main_photo.png" alt="Anirban Sil, Senior PHP / Web Developer" class="h-full w-full object-cover" />
+      <!-- About -->
+      <section id="about" class="border-t border-border py-24">
+        <div class="container-page">
+          <div class="reveal max-w-2xl">
+            <span class="section-eyebrow">About Me</span>
+            <h2 class="section-heading">
+              A senior developer who ships, not just codes
+            </h2>
           </div>
-          <div class="absolute -bottom-6 -left-6 hidden rounded-2xl border border-border bg-surface-2/90 px-5 py-4 backdrop-blur sm:block">
-            <p class="text-sm font-semibold text-heading"><i class="fa-solid fa-location-dot text-brand-400"></i> Kolkata, India</p>
-            <p class="text-xs text-muted">Available Immediately</p>
+
+          <div class="mt-12 grid gap-12 lg:grid-cols-[1.4fr_1fr]">
+            <div
+              class="reveal space-y-5 text-base leading-relaxed text-body sm:text-lg"
+            >
+              <p>
+                I'm a Senior PHP Developer with
+                <strong class="text-heading">8+ years of experience</strong> in
+                full-stack web development, backend architecture, and custom web
+                application development using
+                <strong class="text-heading"
+                  >Core PHP, Laravel, CodeIgniter, WordPress, MySQL</strong
+                >
+                and RESTful APIs.
+              </p>
+              <p>
+                I have a proven track record designing, building and maintaining
+                scalable, high-performance applications across the full
+                development lifecycle — from requirements analysis and system
+                design through deployment and maintenance — for clients spanning
+                Real Estate, E-commerce, Healthcare, Finance, Education,
+                Hospitality, Logistics and more.
+              </p>
+              <p>
+                I'm also an early adopter of AI-assisted development workflows —
+                Cursor AI, GitHub Copilot, ChatGPT and Claude — using them to
+                accelerate coding, testing and debugging while improving code
+                quality and cutting development cycle time by 30%+.
+              </p>
+
+              <div class="grid gap-4 pt-4 sm:grid-cols-3">
+                <div class="card p-5">
+                  <i class="fa-solid fa-code text-xl text-brand-400"></i>
+                  <h3 class="mt-3 text-sm font-semibold text-heading">
+                    Backend Architecture
+                  </h3>
+                  <p class="mt-1 text-xs text-muted">
+                    Scalable PHP, Laravel &amp; CodeIgniter systems.
+                  </p>
+                </div>
+                <div class="card p-5">
+                  <i class="fa-brands fa-wordpress text-xl text-brand-400"></i>
+                  <h3 class="mt-3 text-sm font-semibold text-heading">
+                    WordPress Engineering
+                  </h3>
+                  <p class="mt-1 text-xs text-muted">
+                    Custom themes, plugins &amp; enterprise builds.
+                  </p>
+                </div>
+                <div class="card p-5">
+                  <i
+                    class="fa-solid fa-wand-magic-sparkles text-xl text-brand-400"
+                  ></i>
+                  <h3 class="mt-3 text-sm font-semibold text-heading">
+                    AI-Accelerated Delivery
+                  </h3>
+                  <p class="mt-1 text-xs text-muted">
+                    Faster shipping without cutting quality.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="reveal">
+              <div class="card divide-y divide-border overflow-hidden">
+                <div class="flex items-center justify-between px-6 py-4">
+                  <span class="text-sm text-muted">Location</span>
+                  <span class="text-sm font-medium text-heading"
+                    >Kolkata, West Bengal, India</span
+                  >
+                </div>
+                <div class="flex items-center justify-between px-6 py-4">
+                  <span class="text-sm text-muted">Experience</span>
+                  <span class="text-sm font-medium text-heading">8+ Years</span>
+                </div>
+                <div class="flex items-center justify-between px-6 py-4">
+                  <span class="text-sm text-muted">Email</span>
+                  <a
+                    href="mailto:anirbansil03@gmail.com"
+                    class="text-sm font-medium text-heading hover:text-brand-400"
+                    >anirbansil03@gmail.com</a
+                  >
+                </div>
+                <div class="flex items-center justify-between px-6 py-4">
+                  <span class="text-sm text-muted">Phone</span>
+                  <a
+                    href="tel:+919123040509"
+                    class="text-sm font-medium text-heading hover:text-brand-400"
+                    >+91 91230 40509</a
+                  >
+                </div>
+                <div class="flex items-center justify-between px-6 py-4">
+                  <span class="text-sm text-muted">Languages</span>
+                  <span class="text-sm font-medium text-heading"
+                    >Bengali, Hindi, English</span
+                  >
+                </div>
+                <div class="flex items-center justify-between px-6 py-4">
+                  <span class="text-sm text-muted">Availability</span>
+                  <span
+                    class="inline-flex items-center gap-1.5 rounded-full bg-accent-500/10 px-3 py-1 text-xs font-semibold text-accent-400"
+                  >
+                    <i class="fa-solid fa-circle-check"></i> Immediate Joiner
+                  </span>
+                </div>
+              </div>
+
+              <a
+                href="resume-anirban-sil.pdf"
+                download
+                class="btn-primary mt-6 w-full justify-center"
+              >
+                <i class="fa-solid fa-download"></i> Download Full Resume
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="border-t border-border bg-surface/40 py-24">
+        <div class="container-page">
+          <div class="reveal max-w-2xl">
+            <span class="section-eyebrow">Skills</span>
+            <h2 class="section-heading">Technical toolbox</h2>
+            <p class="mt-4 text-body">
+              Technologies and tools I use to design, build and ship production
+              web applications.
+            </p>
+          </div>
+
+          <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="reveal card p-6">
+              <h3
+                class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300"
+              >
+                <i class="fa-solid fa-server"></i> Languages &amp; Backend
+              </h3>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="pill">PHP</span><span class="pill">Core PHP</span
+                ><span class="pill">Laravel</span>
+                <span class="pill">CodeIgniter</span
+                ><span class="pill">WordPress</span
+                ><span class="pill">JavaScript</span
+                ><span class="pill">jQuery</span>
+              </div>
+            </div>
+
+            <div class="reveal card p-6">
+              <h3
+                class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300"
+              >
+                <i class="fa-solid fa-database"></i> Databases
+              </h3>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="pill">MySQL</span><span class="pill">RDBMS</span
+                ><span class="pill">Schema Design</span>
+              </div>
+            </div>
+
+            <div class="reveal card p-6">
+              <h3
+                class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300"
+              >
+                <i class="fa-solid fa-display"></i> Frontend
+              </h3>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="pill">HTML5</span><span class="pill">CSS3</span
+                ><span class="pill">AJAX</span><span class="pill">JSON</span>
+              </div>
+            </div>
+
+            <div class="reveal card p-6">
+              <h3
+                class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300"
+              >
+                <i class="fa-solid fa-plug"></i> APIs &amp; Integrations
+              </h3>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="pill">REST APIs</span
+                ><span class="pill">Payment Gateways</span
+                ><span class="pill">ZOHO CRM</span>
+                <span class="pill">WooCommerce</span
+                ><span class="pill">ACF</span><span class="pill">Elementor</span
+                ><span class="pill">WPBakery</span>
+              </div>
+            </div>
+
+            <div class="reveal card p-6">
+              <h3
+                class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300"
+              >
+                <i class="fa-solid fa-wand-magic-sparkles"></i> AI-Driven
+                Engineering
+              </h3>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="pill">Cursor AI</span
+                ><span class="pill">GitHub Copilot</span
+                ><span class="pill">ChatGPT</span>
+                <span class="pill">Claude</span
+                ><span class="pill">Prompt Engineering</span>
+              </div>
+            </div>
+
+            <div class="reveal card p-6">
+              <h3
+                class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300"
+              >
+                <i class="fa-solid fa-toolbox"></i> Tools &amp; Platforms
+              </h3>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="pill">Git</span><span class="pill">GitHub</span
+                ><span class="pill">GitLab</span>
+                <span class="pill">VS Code</span
+                ><span class="pill">Postman</span><span class="pill">XAMPP</span
+                ><span class="pill">WAMP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="border-t border-border py-24">
+        <div class="container-page">
+          <div class="reveal max-w-2xl">
+            <span class="section-eyebrow">Experience</span>
+            <h2 class="section-heading">Where I've worked</h2>
+          </div>
+
+          <ol class="mt-12 space-y-8 border-l border-border pl-8">
+            <li class="reveal relative">
+              <span
+                class="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full border-4 border-ink bg-accent-400"
+              ></span>
+              <div class="card p-6">
+                <div
+                  class="flex flex-wrap items-baseline justify-between gap-2"
+                >
+                  <h3 class="text-lg font-semibold text-heading">
+                    Senior Web Developer
+                    <span class="font-normal text-muted">· SB Infowaves</span>
+                  </h3>
+                  <span class="pill !py-1">Oct 2024 — Present</span>
+                </div>
+                <p class="mt-1 text-sm text-muted">
+                  <i class="fa-solid fa-location-dot"></i> Kolkata, India
+                </p>
+                <ul
+                  class="mt-4 list-disc space-y-2 pl-5 text-sm text-body sm:text-base"
+                >
+                  <li>
+                    Architect and deliver end-to-end web applications, advanced
+                    WordPress custom plugins, and enterprise backend systems
+                    using Core PHP, WordPress, Laravel and REST APIs.
+                  </li>
+                  <li>
+                    Leverage AI developer tools (Cursor AI, GitHub Copilot,
+                    ChatGPT) to optimize backend code generation and automate
+                    boilerplate, cutting development cycle time by over 30%.
+                  </li>
+                  <li>
+                    Own full lifecycle development using AI-assisted workflows
+                    to build scalable, high-performance production modules on
+                    schedule.
+                  </li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="reveal relative">
+              <span
+                class="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full border-4 border-ink bg-brand-500"
+              ></span>
+              <div class="card p-6">
+                <div
+                  class="flex flex-wrap items-baseline justify-between gap-2"
+                >
+                  <h3 class="text-lg font-semibold text-heading">
+                    Software Engineer
+                    <span class="font-normal text-muted"
+                      >· Max Mobility Pvt. Ltd.</span
+                    >
+                  </h3>
+                  <span class="pill !py-1">Sep 2023 — Apr 2024</span>
+                </div>
+                <p class="mt-1 text-sm text-muted">
+                  <i class="fa-solid fa-location-dot"></i> Kolkata, India
+                </p>
+                <ul
+                  class="mt-4 list-disc space-y-2 pl-5 text-sm text-body sm:text-base"
+                >
+                  <li>
+                    Developed robust web applications, enterprise dashboards and
+                    admin panels using PHP, Laravel, WordPress, CodeIgniter and
+                    third-party API integrations.
+                  </li>
+                  <li>
+                    Diagnosed and resolved complex, high-priority software bugs
+                    with complete accuracy, maintaining seamless user experience
+                    and application uptime.
+                  </li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="reveal relative">
+              <span
+                class="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full border-4 border-ink bg-brand-500"
+              ></span>
+              <div class="card p-6">
+                <div
+                  class="flex flex-wrap items-baseline justify-between gap-2"
+                >
+                  <h3 class="text-lg font-semibold text-heading">
+                    Software Engineer
+                    <span class="font-normal text-muted"
+                      >· SentientGeeks Software &amp; Consultancy</span
+                    >
+                  </h3>
+                  <span class="pill !py-1">Apr 2022 — Aug 2023</span>
+                </div>
+                <p class="mt-1 text-sm text-muted">
+                  <i class="fa-solid fa-location-dot"></i> Kolkata, India
+                </p>
+                <ul
+                  class="mt-4 list-disc space-y-2 pl-5 text-sm text-body sm:text-base"
+                >
+                  <li>
+                    Engineered interactive web applications that processed,
+                    analyzed and visually rendered critical client data for
+                    business decision-making.
+                  </li>
+                  <li>
+                    Delivered full-stack development including frontend UI
+                    customization and time-sensitive database updates for
+                    production systems.
+                  </li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="reveal relative">
+              <span
+                class="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full border-4 border-ink bg-brand-500"
+              ></span>
+              <div class="card p-6">
+                <div
+                  class="flex flex-wrap items-baseline justify-between gap-2"
+                >
+                  <h3 class="text-lg font-semibold text-heading">
+                    Application Developer
+                    <span class="font-normal text-muted"
+                      >· Pixel Solutionz</span
+                    >
+                  </h3>
+                  <span class="pill !py-1">Jul 2019 — Apr 2022</span>
+                </div>
+                <p class="mt-1 text-sm text-muted">
+                  <i class="fa-solid fa-location-dot"></i> Kolkata, India
+                </p>
+                <ul
+                  class="mt-4 list-disc space-y-2 pl-5 text-sm text-body sm:text-base"
+                >
+                  <li>
+                    Engineered bespoke WordPress solutions incorporating
+                    Advanced Custom Fields (ACF), custom post types and external
+                    REST API integrations.
+                  </li>
+                  <li>
+                    Planned, developed and debugged high-traffic web
+                    applications, consistently maintaining high quality
+                    standards and meeting strict delivery deadlines.
+                  </li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="reveal relative">
+              <span
+                class="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full border-4 border-ink bg-brand-500"
+              ></span>
+              <div class="card p-6">
+                <div
+                  class="flex flex-wrap items-baseline justify-between gap-2"
+                >
+                  <h3 class="text-lg font-semibold text-heading">
+                    Junior PHP Developer
+                    <span class="font-normal text-muted"
+                      >· Techduple Technologies</span
+                    >
+                  </h3>
+                  <span class="pill !py-1">Jun 2018 — Jul 2019</span>
+                </div>
+                <p class="mt-1 text-sm text-muted">
+                  <i class="fa-solid fa-location-dot"></i> Kolkata, India
+                </p>
+                <ul
+                  class="mt-4 list-disc space-y-2 pl-5 text-sm text-body sm:text-base"
+                >
+                  <li>
+                    Delivered full lifecycle development for 30+ critical client
+                    projects with a 100% on-time delivery record.
+                  </li>
+                  <li>
+                    Developed custom websites and admin panels using Core PHP
+                    and custom WordPress architectures.
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+
+          <!-- Education -->
+          <div class="reveal mt-16">
+            <h3
+              class="text-sm font-semibold uppercase tracking-wide text-brand-300"
+            >
+              <i class="fa-solid fa-graduation-cap"></i> Education
+            </h3>
+            <div class="mt-4 grid gap-4 sm:grid-cols-2">
+              <div class="card p-5">
+                <p class="font-semibold text-heading">
+                  Master of Computer Applications (MCA)
+                </p>
+                <p class="text-sm text-muted">Amity University</p>
+              </div>
+              <div class="card p-5">
+                <p class="font-semibold text-heading">
+                  Bachelor of Commerce (B.Com), Financial Accounting
+                </p>
+                <p class="text-sm text-muted">
+                  West Bengal State University (WBSU)
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects / Expertise -->
+      <section id="projects" class="border-t border-border bg-surface/40 py-24">
+        <div class="container-page">
+          <div class="reveal max-w-2xl">
+            <span class="section-eyebrow">Projects &amp; Expertise</span>
+            <h2 class="section-heading">What I build</h2>
+            <p class="mt-4 text-body">
+              Representative areas of work across 8+ years and 5 companies —
+              from enterprise backends to AI-accelerated delivery.
+            </p>
+          </div>
+
+          <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div
+              class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50"
+            >
+              <div
+                class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400"
+              >
+                <i class="fa-brands fa-wordpress text-xl"></i>
+              </div>
+              <h3 class="mt-5 text-lg font-semibold text-heading">
+                Enterprise WordPress Development
+              </h3>
+              <p class="mt-2 text-sm text-body">
+                Advanced custom plugins, themes and enterprise backend systems
+                built with Core PHP, WordPress and REST APIs for
+                production-scale traffic.
+              </p>
+            </div>
+
+            <div
+              class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50"
+            >
+              <div
+                class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400"
+              >
+                <i class="fa-solid fa-sitemap text-xl"></i>
+              </div>
+              <h3 class="mt-5 text-lg font-semibold text-heading">
+                Custom CRM &amp; ERP Modules
+              </h3>
+              <p class="mt-2 text-sm text-body">
+                Bespoke CRM and ERP modules and enterprise admin dashboards
+                using PHP, Laravel and WordPress for business-critical
+                operations.
+              </p>
+            </div>
+
+            <div
+              class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50"
+            >
+              <div
+                class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400"
+              >
+                <i class="fa-solid fa-cart-shopping text-xl"></i>
+              </div>
+              <h3 class="mt-5 text-lg font-semibold text-heading">
+                E-commerce &amp; Payments
+              </h3>
+              <p class="mt-2 text-sm text-body">
+                WooCommerce-based e-commerce builds with secure payment gateway
+                integrations and ZOHO CRM connectivity.
+              </p>
+            </div>
+
+            <div
+              class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50"
+            >
+              <div
+                class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400"
+              >
+                <i class="fa-solid fa-plug-circle-bolt text-xl"></i>
+              </div>
+              <h3 class="mt-5 text-lg font-semibold text-heading">
+                REST API Design &amp; Integration
+              </h3>
+              <p class="mt-2 text-sm text-body">
+                Engineered and integrated RESTful APIs connecting third-party
+                services, CRMs and custom platforms for seamless data flow.
+              </p>
+            </div>
+
+            <div
+              class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50"
+            >
+              <div
+                class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400"
+              >
+                <i class="fa-solid fa-earth-asia text-xl"></i>
+              </div>
+              <h3 class="mt-5 text-lg font-semibold text-heading">
+                Multi-Industry Web Applications
+              </h3>
+              <p class="mt-2 text-sm text-body">
+                Built and maintained high-traffic applications across Real
+                Estate, Education, Travel, Hospitality, Healthcare, Finance and
+                Logistics.
+              </p>
+            </div>
+
+            <div
+              class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50"
+            >
+              <div
+                class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400"
+              >
+                <i class="fa-solid fa-wand-magic-sparkles text-xl"></i>
+              </div>
+              <h3 class="mt-5 text-lg font-semibold text-heading">
+                AI-Accelerated Development
+              </h3>
+              <p class="mt-2 text-sm text-body">
+                Adopted AI-assisted engineering (Cursor AI, GitHub Copilot,
+                ChatGPT, Claude) to cut development cycle time by 30%+ without
+                sacrificing quality.
+              </p>
+            </div>
+          </div>
+
+          <!-- Selected Work screenshots -->
+          <div class="reveal mt-20">
+            <h3
+              class="text-sm font-semibold uppercase tracking-wide text-brand-300"
+            >
+              <i class="fa-solid fa-images"></i> Selected Work
+            </h3>
+            <p class="mt-2 max-w-2xl text-body">
+              A few live sites and platforms I've built for clients. Client
+              details are kept confidential per client policy — screenshots
+              only.
+            </p>
+
+            <div class="work-filters mt-8 flex flex-wrap gap-2" role="tablist" aria-label="Filter projects by category">
+              <button type="button" class="work-filter is-active" data-filter="all">All</button>
+              <button type="button" class="work-filter" data-filter="business">Business &amp; Services</button>
+              <button type="button" class="work-filter" data-filter="ecommerce">E-commerce</button>
+              <button type="button" class="work-filter" data-filter="hospitality">Hospitality &amp; Events</button>
+              <button type="button" class="work-filter" data-filter="community">Community &amp; Education</button>
+              <button type="button" class="work-filter" data-filter="apps">Web Apps &amp; Dashboards</button>
+            </div>
+
+            <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/dcbs-full.jpg"
+                data-category="community"
+                data-title="DCBS — NGO &amp; Community Platform"
+                data-desc="Site for Dhosa Chandaneswar Bratyajana Samity: program pages, impact stats, an interactive reach map, partner logos and a donor call-to-action."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/dcbs.jpg"
+                    alt="DCBS NGO website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    DCBS — NGO &amp; Community Platform
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Programs, impact stats, partners and a donor CTA.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/amfi-wb-full.jpg"
+                data-category="community"
+                data-title="AMFI-WB — Industry Association Site"
+                data-desc="Site for the Association of Microfinance Institutions, West Bengal: member directory, governance pages, events, sponsor showcase and a newsletter signup."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/amfi-wb.jpg"
+                    alt="AMFI-WB association website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    AMFI-WB — Industry Association Site
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Members, governance, events and sponsor showcase.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/pathfinder-full.jpg"
+                data-category="community"
+                data-title="Pathfinder — EdTech Coaching Platform"
+                data-desc="Coaching platform for JEE/NEET/board prep: program finder, mentor and topper highlights, live results counters, center locator and FAQ."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/pathfinder.jpg"
+                    alt="Pathfinder coaching platform screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Pathfinder — EdTech Coaching Platform
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Program finder, results counters and center locator.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/eco-world-craft-full.jpg"
+                data-category="ecommerce"
+                data-title="Eco World Craft — B2B Export Catalog"
+                data-desc="Export catalog site for eco-friendly water hyacinth fiber products: product ranges, custom branding options and a WhatsApp quick-contact flow."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/eco-world-craft.jpg"
+                    alt="Eco World Craft website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Eco World Craft — B2B Export Catalog
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Product catalog with WhatsApp quick-contact flow.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/valueqwest-full.jpg"
+                data-category="business"
+                data-title="ValueQwest — Corporate Advisory Site"
+                data-desc="Site for a supply chain advisory and training firm: service breakdown, client trust bar and testimonials for a global B2B audience."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/valueqwest.jpg"
+                    alt="ValueQwest corporate website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    ValueQwest — Corporate Advisory Site
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Service breakdown with a global client trust bar.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/bas-full.jpg"
+                data-category="community"
+                data-title="Bengali Association Singapore — Community Portal"
+                data-desc="Community association portal: events and Pujo pages, media coverage, membership signup and an online dues payment flow."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/bas.jpg"
+                    alt="Bengali Association Singapore website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Bengali Association Singapore
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Events, membership and online dues payment.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/arshinagar-full.jpg"
+                data-category="hospitality"
+                data-title="Arshinagar Shilpogram — Resort &amp; Farmhouse Booking"
+                data-desc="Countryside retreat site: room booking widget, eco-friendly stay features, village experiences and a guest testimonial carousel."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/arshinagar.jpg"
+                    alt="Arshinagar Shilpogram resort website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Arshinagar Shilpogram — Resort Booking
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Room booking widget and village experiences.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/hotel-eastern-plaza-full.jpg"
+                data-category="hospitality"
+                data-title="Hotel Eastern Plaza — Hotel Booking Site"
+                data-desc="Airport-area hotel site: room types, amenities, service highlights, gallery, guest testimonials and a WhatsApp/call booking flow."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/hotel-eastern-plaza.jpg"
+                    alt="Hotel Eastern Plaza website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Hotel Eastern Plaza
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Room types, amenities and WhatsApp booking flow.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/transformationplus-full.jpg"
+                data-category="business"
+                data-title="Transformationplus — Tech Talent Platform"
+                data-desc="Site for an on-demand IT and management talent firm: role finder, use cases, client logos and outcome-driven case studies."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/transformationplus.jpg"
+                    alt="Transformationplus website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">Transformationplus</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    On-demand tech talent platform with client trust bar.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/a2z-solution-full.jpg"
+                data-category="business"
+                data-title="A2Z Solution — Device Repair Service Site"
+                data-desc="Chip-level repair service site for mobiles, laptops and tablets: service booking, team profiles and customer reviews."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/a2z-solution.jpg"
+                    alt="A2Z Solution website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    A2Z Solution — Repair Service Site
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Device repair booking with team and reviews.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/basu-basu-full.jpg"
+                data-category="business"
+                data-title="Basu &amp; Basu — Chartered Accountants"
+                data-desc="Professional services site for a multi-city CA firm: service breakdown, partner info, client details and career listings."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/basu-basu.jpg"
+                    alt="Basu and Basu Chartered Accountants website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Basu &amp; Basu — Chartered Accountants
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Professional services site for a multi-city CA firm.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/hitachi-ac-full.jpg"
+                data-category="business"
+                data-title="Hitachi AC Service Center — Booking Site"
+                data-desc="AC installation, repair, re-installation and gas filling service site with working hours, service list and customer trust signals."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/hitachi-ac.jpg"
+                    alt="Hitachi AC Service Center website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Hitachi AC Service Center
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    AC install/repair service booking site.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/puja-cargo-full.jpg"
+                data-category="business"
+                data-title="Puja Cargo Packers and Movers"
+                data-desc="Certified packers and movers site for Kolkata: domestic relocation services, service highlights and multiple contact CTAs."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/puja-cargo.jpg"
+                    alt="Puja Cargo Packers and Movers website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Puja Cargo Packers and Movers
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Relocation service site with service highlights.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/uucpl-full.jpg"
+                data-category="business"
+                data-title="UUCPL — Loan Settlement Consultancy"
+                data-desc="Legal and financial services site for a loan settlement consultancy: success stats, client ratings, success stories and consultation booking."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/uucpl.jpg"
+                    alt="UUCPL loan settlement consultancy website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    UUCPL — Loan Settlement Consultancy
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Financial/legal services site with success stats.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/anagen-labs-full.jpg"
+                data-category="ecommerce"
+                data-title="Anagen Labs — Hair Care Product Site"
+                data-desc="E-commerce landing page for a hair regrowth product: product showcase, feature highlights and a shop-now flow."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/anagen-labs.jpg"
+                    alt="Anagen Labs product website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Anagen Labs — Product Site
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    E-commerce landing page for a hair care product.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/interior-decor-full.jpg"
+                data-category="business"
+                data-title="Interior Decor Solution — Design Services Site"
+                data-desc="Interior design services site for Kolkata: concept design showcase, service breakdown and a get-started booking flow."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/interior-decor.jpg"
+                    alt="Interior Decor Solution website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Interior Decor Solution
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Interior design services site for Kolkata.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/imagic-digital-full.jpg"
+                data-category="business"
+                data-title="Imagic Digital — IT Services Agency Site"
+                data-desc="Agency site for an IT and digital solutions firm: strategy, development, SEO and security services, portfolio showcase and a let's-talk contact flow."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/imagic-digital.jpg"
+                    alt="Imagic Digital website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">Imagic Digital</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    IT services &amp; digital agency site.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/we-madam-full.jpg"
+                data-category="hospitality"
+                data-title="We Madam — Bengali Restaurant Site"
+                data-desc="Site for a Kolkata Bengali restaurant chain: bilingual hero, menu, multiple outlet pages, photo gallery and a table reservation flow."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/we-madam.jpg"
+                    alt="We Madam restaurant website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">We Madam</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Bengali restaurant &amp; table booking site.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/unitone-full.png"
+                data-category="apps"
+                data-title="Unit One General Surgery — Report Management System"
+                data-desc="Admin dashboard for a general surgery unit: department-wise patient report records, system management, search &amp; filters, and add/view/edit workflows."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/unitone.png"
+                    alt="Unit One General Surgery report management dashboard screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Unit One General Surgery
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Hospital report management dashboard.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/SI-Surgical-full.png"
+                data-category="business"
+                data-title="SI Surgical — Medical Equipment Manufacturer Site"
+                data-desc="Corporate site for a medical and surgical equipment manufacturer: product &amp; solutions catalog, gallery, downloads, careers and a request-a-quote flow."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/SI-Surgical.png"
+                    alt="SI Surgical medical equipment website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">SI Surgical</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Medical equipment manufacturer site.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/hrms-full.png"
+                data-category="apps"
+                data-title="HRMify — HR Management System"
+                data-desc="People operations platform: employee directory, attendance check-in/out, multi-step leave approvals, document verification, announcements and team reports."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/hrms.png"
+                    alt="HRMify HR management dashboard screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">HRMify</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    HR, attendance &amp; leave management system.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/we-been-knew-full.jpg"
+                data-category="hospitality"
+                data-title="We Been Knew — Live Show Ticketing Site"
+                data-desc="Event site for a live theatrical show: seat reservations, cast &amp; creative team pages and media coverage."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/we-been-knew.jpg"
+                    alt="We Been Knew website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">We Been Knew</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Live show ticketing &amp; event site.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/ida-mortgage-full.jpg"
+                data-category="business"
+                data-title="IDA — Dallas Mortgage Broker Site"
+                data-desc="Site for a Dallas mortgage brokerage: home purchase and refinance flows, rate comparison and lead capture."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/ida-mortgage.jpg"
+                    alt="IDA Dallas mortgage broker website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    IDA — Mortgage Broker Site
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Dallas mortgage brokerage with lead capture.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/coastal-cleans-full.jpg"
+                data-category="business"
+                data-title="Coastal Cleans — Cleveland Cleaning Company"
+                data-desc="Site for a Cleveland, Ohio cleaning company: service breakdown, appointment booking and contact flow."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/coastal-cleans.jpg"
+                    alt="Coastal Cleans website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">Coastal Cleans</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Cleveland cleaning company booking site.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/52-racing-team-full.jpg"
+                data-category="community"
+                data-title="52 Racing Team — Motorsport Team Site"
+                data-desc="Site for a competitive motorsport racing team: riders, race calendar, news &amp; events and sponsor gallery."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/52-racing-team.jpg"
+                    alt="52 Racing Team website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">52 Racing Team</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Motorsport team site with race calendar.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/quebec-plomberie-full.jpg"
+                data-category="business"
+                data-title="Quebec Plomberie et Drain — Plumbing Service Site"
+                data-desc="Bilingual plumbing service site for Montreal &amp; Laval: service list, estimate requests and location info."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/quebec-plomberie.jpg"
+                    alt="Quebec Plomberie et Drain website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Quebec Plomberie et Drain
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Bilingual plumbing service site (Montreal/Laval).
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/statler-protective-full.jpg"
+                data-category="business"
+                data-title="Statler Protective Services — Security Site"
+                data-desc="Site for a contract security and investigations firm: services, consulting, bid requests and state licensing info."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/statler-protective.jpg"
+                    alt="Statler Protective Services website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Statler Protective Services
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Contract security &amp; investigations site.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/amazingmd-full.jpg"
+                data-category="ecommerce"
+                data-title="Amazingmd — E-commerce Site"
+                data-desc="E-commerce storefront: category browsing, promotions bar, rewards program and a streamlined checkout flow."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/amazingmd.jpg"
+                    alt="Amazingmd website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">Amazingmd</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    E-commerce storefront with rewards program.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/inner-dojo-full.jpg"
+                data-category="hospitality"
+                data-title="Inner Dojo Retreats — Wellness Retreat Site"
+                data-desc="Booking site for a mind-body wellness retreat: events, method breakdown, testimonials and booking flow."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/inner-dojo.jpg"
+                    alt="Inner Dojo Retreats website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">
+                    Inner Dojo Retreats
+                  </h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Wellness retreat booking site.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/medica-weightloss-full.jpg"
+                data-category="ecommerce"
+                data-title="Medica Weight Loss — Telehealth Site"
+                data-desc="Telehealth e-commerce site for prescription weight-loss medication: eligibility check, plans and online ordering."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/medica-weightloss.jpg"
+                    alt="Medica Weight Loss website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">Medica Weight Loss</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Telehealth site for weight-loss medication.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/maha-expo-full.jpg"
+                data-category="business"
+                data-title="Maha Expo — Solid Surface Repair Site"
+                data-desc="Site for a certified solid surface repair and fabrication company: services, gallery and consultation requests."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/maha-expo.jpg"
+                    alt="Maha Expo website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">Maha Expo</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Solid surface repair &amp; fabrication site.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/hostel-kc-full.jpg"
+                data-category="hospitality"
+                data-title="The Hostel KC — Hostel Booking Site"
+                data-desc="Booking site for an affordable Kansas City hostel: room availability, check-in/out dates and online booking."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/hostel-kc.jpg"
+                    alt="The Hostel KC website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">The Hostel KC</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Kansas City hostel booking site.
+                  </p>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50"
+                data-full="img/projects/velocity-connect-full.jpg"
+                data-category="business"
+                data-title="Velocity Connect — Sales Recruiting Site"
+                data-desc="Recruiting site for a door-to-door sales &amp; telecom company: role highlights, agent verification and lead forms."
+              >
+                <div class="aspect-[16/10] overflow-hidden">
+                  <img
+                    src="img/projects/velocity-connect.jpg"
+                    alt="Velocity Connect website screenshot"
+                    class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="p-5">
+                  <h4 class="font-semibold text-heading">Velocity Connect</h4>
+                  <p class="mt-1 text-sm text-muted">
+                    Sales recruiting &amp; telecom services site.
+                  </p>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lightbox -->
+      <div
+        id="work-lightbox"
+        class="fixed inset-0 z-[100] hidden items-center justify-center bg-ink/90 p-4 backdrop-blur sm:p-8"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="work-lightbox-title"
+      >
+        <button
+          type="button"
+          id="work-lightbox-close"
+          aria-label="Close"
+          class="absolute right-4 top-4 grid h-10 w-10 place-items-center rounded-full border border-border bg-surface-2 text-heading sm:right-8 sm:top-8"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div
+          class="flex max-h-[85vh] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-border bg-surface-2"
+        >
+          <div class="border-b border-border p-6">
+            <h3
+              id="work-lightbox-title"
+              class="text-lg font-semibold text-heading"
+            ></h3>
+            <p id="work-lightbox-desc" class="mt-2 text-sm text-body"></p>
+            <p id="work-lightbox-hint" class="mt-2 text-xs text-muted">
+              <i class="fa-solid fa-arrows-up-down"></i> Scroll to see the full
+              page
+            </p>
+          </div>
+
+          <div id="work-lightbox-imgwrap" class="overflow-auto">
+            <img id="work-lightbox-img" src="" alt="" class="w-full" />
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- About -->
-    <section id="about" class="border-t border-border py-24">
-      <div class="container-page">
-        <div class="reveal max-w-2xl">
-          <span class="section-eyebrow">About Me</span>
-          <h2 class="section-heading">A senior developer who ships, not just codes</h2>
-        </div>
+      <!-- Contact -->
+      <section id="contact" class="border-t border-border py-24">
+        <div class="container-page">
+          <div class="reveal max-w-2xl">
+            <span class="section-eyebrow">Contact</span>
+            <h2 class="section-heading">Let's work together</h2>
+            <p class="mt-4 text-body">
+              I'm an immediate joiner, open to full-time and freelance
+              opportunities. Reach out and I'll get back to you promptly.
+            </p>
+          </div>
 
-        <div class="mt-12 grid gap-12 lg:grid-cols-[1.4fr_1fr]">
-          <div class="reveal space-y-5 text-base leading-relaxed text-body sm:text-lg">
-            <p>
-              I'm a Senior PHP Developer with <strong class="text-heading">8+ years of experience</strong> in full-stack web
-              development, backend architecture, and custom web application development using
-              <strong class="text-heading">Core PHP, Laravel, CodeIgniter, WordPress, MySQL</strong> and RESTful APIs.
-            </p>
-            <p>
-              I have a proven track record designing, building and maintaining scalable, high-performance applications
-              across the full development lifecycle — from requirements analysis and system design through deployment
-              and maintenance — for clients spanning Real Estate, E-commerce, Healthcare, Finance, Education, Hospitality,
-              Logistics and more.
-            </p>
-            <p>
-              I'm also an early adopter of AI-assisted development workflows — Cursor AI, GitHub Copilot, ChatGPT and
-              Claude — using them to accelerate coding, testing and debugging while improving code quality and cutting
-              development cycle time by 30%+.
-            </p>
-
-            <div class="grid gap-4 pt-4 sm:grid-cols-3">
-              <div class="card p-5">
-                <i class="fa-solid fa-code text-xl text-brand-400"></i>
-                <h3 class="mt-3 text-sm font-semibold text-heading">Backend Architecture</h3>
-                <p class="mt-1 text-xs text-muted">Scalable PHP, Laravel &amp; CodeIgniter systems.</p>
-              </div>
-              <div class="card p-5">
-                <i class="fa-brands fa-wordpress text-xl text-brand-400"></i>
-                <h3 class="mt-3 text-sm font-semibold text-heading">WordPress Engineering</h3>
-                <p class="mt-1 text-xs text-muted">Custom themes, plugins &amp; enterprise builds.</p>
-              </div>
-              <div class="card p-5">
-                <i class="fa-solid fa-wand-magic-sparkles text-xl text-brand-400"></i>
-                <h3 class="mt-3 text-sm font-semibold text-heading">AI-Accelerated Delivery</h3>
-                <p class="mt-1 text-xs text-muted">Faster shipping without cutting quality.</p>
-              </div>
+          <div class="reveal mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <a
+              href="tel:+919123040509"
+              class="card p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50"
+            >
+              <i class="fa-solid fa-phone text-xl text-brand-400"></i>
+              <p class="mt-3 text-sm text-muted">Phone</p>
+              <p class="mt-1 font-semibold text-heading">+91 91230 40509</p>
+            </a>
+            <a
+              href="mailto:anirbansil03@gmail.com"
+              class="card p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50"
+            >
+              <i class="fa-solid fa-envelope text-xl text-brand-400"></i>
+              <p class="mt-3 text-sm text-muted">Email</p>
+              <p class="mt-1 text-sm font-semibold text-heading sm:text-base">
+                anirbansil03@<wbr />gmail.com
+              </p>
+            </a>
+            <div class="card p-6">
+              <i class="fa-solid fa-location-dot text-xl text-brand-400"></i>
+              <p class="mt-3 text-sm text-muted">Location</p>
+              <p class="mt-1 font-semibold text-heading">
+                Kolkata, West Bengal, India
+              </p>
+            </div>
+            <div class="card p-6">
+              <i class="fa-solid fa-circle-check text-xl text-brand-400"></i>
+              <p class="mt-3 text-sm text-muted">Notice Period</p>
+              <p class="mt-1 font-semibold text-heading">Immediate Joiner</p>
             </div>
           </div>
 
-          <div class="reveal">
-            <div class="card divide-y divide-border overflow-hidden">
-              <div class="flex items-center justify-between px-6 py-4">
-                <span class="text-sm text-muted">Location</span>
-                <span class="text-sm font-medium text-heading">Kolkata, West Bengal, India</span>
-              </div>
-              <div class="flex items-center justify-between px-6 py-4">
-                <span class="text-sm text-muted">Experience</span>
-                <span class="text-sm font-medium text-heading">8+ Years</span>
-              </div>
-              <div class="flex items-center justify-between px-6 py-4">
-                <span class="text-sm text-muted">Email</span>
-                <a href="mailto:anirbansil03@gmail.com" class="text-sm font-medium text-heading hover:text-brand-400">anirbansil03@gmail.com</a>
-              </div>
-              <div class="flex items-center justify-between px-6 py-4">
-                <span class="text-sm text-muted">Phone</span>
-                <a href="tel:+919123040509" class="text-sm font-medium text-heading hover:text-brand-400">+91 91230 40509</a>
-              </div>
-              <div class="flex items-center justify-between px-6 py-4">
-                <span class="text-sm text-muted">Languages</span>
-                <span class="text-sm font-medium text-heading">Bengali, Hindi, English</span>
-              </div>
-              <div class="flex items-center justify-between px-6 py-4">
-                <span class="text-sm text-muted">Availability</span>
-                <span class="inline-flex items-center gap-1.5 rounded-full bg-accent-500/10 px-3 py-1 text-xs font-semibold text-accent-400">
-                  <i class="fa-solid fa-circle-check"></i> Immediate Joiner
-                </span>
-              </div>
-            </div>
-
-            <a href="resume-anirban-sil.pdf" download class="btn-primary mt-6 w-full justify-center">
-              <i class="fa-solid fa-download"></i> Download Full Resume
+          <div class="reveal mt-10 flex flex-wrap items-center gap-4">
+            <a href="mailto:anirbansil03@gmail.com" class="btn-primary">
+              <i class="fa-solid fa-paper-plane"></i> Email Me
+            </a>
+            <a
+              href="https://www.linkedin.com/in/anirbansil03/"
+              target="_blank"
+              rel="noopener"
+              class="btn-outline"
+            >
+              <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+            </a>
+            <a
+              href="https://github.com/anirbansil"
+              target="_blank"
+              rel="noopener"
+              class="btn-outline"
+            >
+              <i class="fa-brands fa-github"></i> GitHub
             </a>
           </div>
         </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-border py-10">
+      <div
+        class="container-page flex flex-col items-center justify-between gap-4 sm:flex-row"
+      >
+        <p class="text-sm text-muted">
+          © <span id="year"></span> Anirban Sil. All rights reserved.
+        </p>
+        <div class="flex items-center gap-4 text-muted">
+          <a
+            href="https://www.linkedin.com/in/anirbansil03/"
+            target="_blank"
+            rel="noopener"
+            class="hover:text-heading"
+            aria-label="LinkedIn"
+            ><i class="fa-brands fa-linkedin-in"></i
+          ></a>
+          <a
+            href="https://github.com/anirbansil"
+            target="_blank"
+            rel="noopener"
+            class="hover:text-heading"
+            aria-label="GitHub"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a
+            href="https://www.facebook.com/anirban.sil.378"
+            target="_blank"
+            rel="noopener"
+            class="hover:text-heading"
+            aria-label="Facebook"
+            ><i class="fa-brands fa-facebook-f"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/anirbansil03"
+            target="_blank"
+            rel="noopener"
+            class="hover:text-heading"
+            aria-label="Instagram"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+        </div>
+        <a href="#home" class="text-sm text-muted hover:text-heading"
+          >Back to top <i class="fa-solid fa-arrow-up"></i
+        ></a>
       </div>
-    </section>
+    </footer>
 
-    <!-- Skills -->
-    <section id="skills" class="border-t border-border bg-surface/40 py-24">
-      <div class="container-page">
-        <div class="reveal max-w-2xl">
-          <span class="section-eyebrow">Skills</span>
-          <h2 class="section-heading">Technical toolbox</h2>
-          <p class="mt-4 text-body">Technologies and tools I use to design, build and ship production web applications.</p>
-        </div>
-
-        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          <div class="reveal card p-6">
-            <h3 class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300">
-              <i class="fa-solid fa-server"></i> Languages &amp; Backend
-            </h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="pill">PHP</span><span class="pill">Core PHP</span><span class="pill">Laravel</span>
-              <span class="pill">CodeIgniter</span><span class="pill">WordPress</span><span class="pill">JavaScript</span><span class="pill">jQuery</span>
-            </div>
-          </div>
-
-          <div class="reveal card p-6">
-            <h3 class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300">
-              <i class="fa-solid fa-database"></i> Databases
-            </h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="pill">MySQL</span><span class="pill">RDBMS</span><span class="pill">Schema Design</span>
-            </div>
-          </div>
-
-          <div class="reveal card p-6">
-            <h3 class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300">
-              <i class="fa-solid fa-display"></i> Frontend
-            </h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">AJAX</span><span class="pill">JSON</span>
-            </div>
-          </div>
-
-          <div class="reveal card p-6">
-            <h3 class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300">
-              <i class="fa-solid fa-plug"></i> APIs &amp; Integrations
-            </h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="pill">REST APIs</span><span class="pill">Payment Gateways</span><span class="pill">ZOHO CRM</span>
-              <span class="pill">WooCommerce</span><span class="pill">ACF</span><span class="pill">Elementor</span><span class="pill">WPBakery</span>
-            </div>
-          </div>
-
-          <div class="reveal card p-6">
-            <h3 class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300">
-              <i class="fa-solid fa-wand-magic-sparkles"></i> AI-Driven Engineering
-            </h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="pill">Cursor AI</span><span class="pill">GitHub Copilot</span><span class="pill">ChatGPT</span>
-              <span class="pill">Claude</span><span class="pill">Prompt Engineering</span>
-            </div>
-          </div>
-
-          <div class="reveal card p-6">
-            <h3 class="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-brand-300">
-              <i class="fa-solid fa-toolbox"></i> Tools &amp; Platforms
-            </h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">GitLab</span>
-              <span class="pill">VS Code</span><span class="pill">Postman</span><span class="pill">XAMPP</span><span class="pill">WAMP</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section id="experience" class="border-t border-border py-24">
-      <div class="container-page">
-        <div class="reveal max-w-2xl">
-          <span class="section-eyebrow">Experience</span>
-          <h2 class="section-heading">Where I've worked</h2>
-        </div>
-
-        <ol class="mt-12 space-y-8 border-l border-border pl-8">
-
-          <li class="reveal relative">
-            <span class="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full border-4 border-ink bg-accent-400"></span>
-            <div class="card p-6">
-              <div class="flex flex-wrap items-baseline justify-between gap-2">
-                <h3 class="text-lg font-semibold text-heading">Senior Web Developer <span class="font-normal text-muted">· SB Infowaves</span></h3>
-                <span class="pill !py-1">Oct 2024 — Present</span>
-              </div>
-              <p class="mt-1 text-sm text-muted"><i class="fa-solid fa-location-dot"></i> Kolkata, India</p>
-              <ul class="mt-4 list-disc space-y-2 pl-5 text-sm text-body sm:text-base">
-                <li>Architect and deliver end-to-end web applications, advanced WordPress custom plugins, and enterprise backend systems using Core PHP, WordPress, Laravel and REST APIs.</li>
-                <li>Leverage AI developer tools (Cursor AI, GitHub Copilot, ChatGPT) to optimize backend code generation and automate boilerplate, cutting development cycle time by over 30%.</li>
-                <li>Own full lifecycle development using AI-assisted workflows to build scalable, high-performance production modules on schedule.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="reveal relative">
-            <span class="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full border-4 border-ink bg-brand-500"></span>
-            <div class="card p-6">
-              <div class="flex flex-wrap items-baseline justify-between gap-2">
-                <h3 class="text-lg font-semibold text-heading">Software Engineer <span class="font-normal text-muted">· Max Mobility Pvt. Ltd.</span></h3>
-                <span class="pill !py-1">Sep 2023 — Apr 2024</span>
-              </div>
-              <p class="mt-1 text-sm text-muted"><i class="fa-solid fa-location-dot"></i> Kolkata, India</p>
-              <ul class="mt-4 list-disc space-y-2 pl-5 text-sm text-body sm:text-base">
-                <li>Developed robust web applications, enterprise dashboards and admin panels using PHP, Laravel, WordPress, CodeIgniter and third-party API integrations.</li>
-                <li>Diagnosed and resolved complex, high-priority software bugs with complete accuracy, maintaining seamless user experience and application uptime.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="reveal relative">
-            <span class="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full border-4 border-ink bg-brand-500"></span>
-            <div class="card p-6">
-              <div class="flex flex-wrap items-baseline justify-between gap-2">
-                <h3 class="text-lg font-semibold text-heading">Software Engineer <span class="font-normal text-muted">· SentientGeeks Software &amp; Consultancy</span></h3>
-                <span class="pill !py-1">Apr 2022 — Aug 2023</span>
-              </div>
-              <p class="mt-1 text-sm text-muted"><i class="fa-solid fa-location-dot"></i> Kolkata, India</p>
-              <ul class="mt-4 list-disc space-y-2 pl-5 text-sm text-body sm:text-base">
-                <li>Engineered interactive web applications that processed, analyzed and visually rendered critical client data for business decision-making.</li>
-                <li>Delivered full-stack development including frontend UI customization and time-sensitive database updates for production systems.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="reveal relative">
-            <span class="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full border-4 border-ink bg-brand-500"></span>
-            <div class="card p-6">
-              <div class="flex flex-wrap items-baseline justify-between gap-2">
-                <h3 class="text-lg font-semibold text-heading">Application Developer <span class="font-normal text-muted">· Pixel Solutionz</span></h3>
-                <span class="pill !py-1">Jul 2019 — Apr 2022</span>
-              </div>
-              <p class="mt-1 text-sm text-muted"><i class="fa-solid fa-location-dot"></i> Kolkata, India</p>
-              <ul class="mt-4 list-disc space-y-2 pl-5 text-sm text-body sm:text-base">
-                <li>Engineered bespoke WordPress solutions incorporating Advanced Custom Fields (ACF), custom post types and external REST API integrations.</li>
-                <li>Planned, developed and debugged high-traffic web applications, consistently maintaining high quality standards and meeting strict delivery deadlines.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="reveal relative">
-            <span class="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full border-4 border-ink bg-brand-500"></span>
-            <div class="card p-6">
-              <div class="flex flex-wrap items-baseline justify-between gap-2">
-                <h3 class="text-lg font-semibold text-heading">Junior PHP Developer <span class="font-normal text-muted">· Techduple Technologies</span></h3>
-                <span class="pill !py-1">Jun 2018 — Jul 2019</span>
-              </div>
-              <p class="mt-1 text-sm text-muted"><i class="fa-solid fa-location-dot"></i> Kolkata, India</p>
-              <ul class="mt-4 list-disc space-y-2 pl-5 text-sm text-body sm:text-base">
-                <li>Delivered full lifecycle development for 30+ critical client projects with a 100% on-time delivery record.</li>
-                <li>Developed custom websites and admin panels using Core PHP and custom WordPress architectures.</li>
-              </ul>
-            </div>
-          </li>
-        </ol>
-
-        <!-- Education -->
-        <div class="reveal mt-16">
-          <h3 class="text-sm font-semibold uppercase tracking-wide text-brand-300"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
-          <div class="mt-4 grid gap-4 sm:grid-cols-2">
-            <div class="card p-5">
-              <p class="font-semibold text-heading">Master of Computer Applications (MCA)</p>
-              <p class="text-sm text-muted">Amity University</p>
-            </div>
-            <div class="card p-5">
-              <p class="font-semibold text-heading">Bachelor of Commerce (B.Com), Financial Accounting</p>
-              <p class="text-sm text-muted">West Bengal State University (WBSU)</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects / Expertise -->
-    <section id="projects" class="border-t border-border bg-surface/40 py-24">
-      <div class="container-page">
-        <div class="reveal max-w-2xl">
-          <span class="section-eyebrow">Projects &amp; Expertise</span>
-          <h2 class="section-heading">What I build</h2>
-          <p class="mt-4 text-body">Representative areas of work across 8+ years and 5 companies — from enterprise backends to AI-accelerated delivery.</p>
-        </div>
-
-        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-
-          <div class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50">
-            <div class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400">
-              <i class="fa-brands fa-wordpress text-xl"></i>
-            </div>
-            <h3 class="mt-5 text-lg font-semibold text-heading">Enterprise WordPress Development</h3>
-            <p class="mt-2 text-sm text-body">Advanced custom plugins, themes and enterprise backend systems built with Core PHP, WordPress and REST APIs for production-scale traffic.</p>
-          </div>
-
-          <div class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50">
-            <div class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400">
-              <i class="fa-solid fa-sitemap text-xl"></i>
-            </div>
-            <h3 class="mt-5 text-lg font-semibold text-heading">Custom CRM &amp; ERP Modules</h3>
-            <p class="mt-2 text-sm text-body">Bespoke CRM and ERP modules and enterprise admin dashboards using PHP, Laravel and WordPress for business-critical operations.</p>
-          </div>
-
-          <div class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50">
-            <div class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400">
-              <i class="fa-solid fa-cart-shopping text-xl"></i>
-            </div>
-            <h3 class="mt-5 text-lg font-semibold text-heading">E-commerce &amp; Payments</h3>
-            <p class="mt-2 text-sm text-body">WooCommerce-based e-commerce builds with secure payment gateway integrations and ZOHO CRM connectivity.</p>
-          </div>
-
-          <div class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50">
-            <div class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400">
-              <i class="fa-solid fa-plug-circle-bolt text-xl"></i>
-            </div>
-            <h3 class="mt-5 text-lg font-semibold text-heading">REST API Design &amp; Integration</h3>
-            <p class="mt-2 text-sm text-body">Engineered and integrated RESTful APIs connecting third-party services, CRMs and custom platforms for seamless data flow.</p>
-          </div>
-
-          <div class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50">
-            <div class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400">
-              <i class="fa-solid fa-earth-asia text-xl"></i>
-            </div>
-            <h3 class="mt-5 text-lg font-semibold text-heading">Multi-Industry Web Applications</h3>
-            <p class="mt-2 text-sm text-body">Built and maintained high-traffic applications across Real Estate, Education, Travel, Hospitality, Healthcare, Finance and Logistics.</p>
-          </div>
-
-          <div class="reveal card group p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50">
-            <div class="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/10 text-brand-400">
-              <i class="fa-solid fa-wand-magic-sparkles text-xl"></i>
-            </div>
-            <h3 class="mt-5 text-lg font-semibold text-heading">AI-Accelerated Development</h3>
-            <p class="mt-2 text-sm text-body">Adopted AI-assisted engineering (Cursor AI, GitHub Copilot, ChatGPT, Claude) to cut development cycle time by 30%+ without sacrificing quality.</p>
-          </div>
-
-        </div>
-
-        <!-- Selected Work screenshots -->
-        <div class="reveal mt-20">
-          <h3 class="text-sm font-semibold uppercase tracking-wide text-brand-300"><i class="fa-solid fa-images"></i> Selected Work</h3>
-          <p class="mt-2 max-w-2xl text-body">A few live sites and platforms I've built for clients. Client details are kept confidential per client policy — screenshots only.</p>
-
-          <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/dcbs-full.jpg" data-title="DCBS — NGO &amp; Community Platform" data-desc="Site for Dhosa Chandaneswar Bratyajana Samity: program pages, impact stats, an interactive reach map, partner logos and a donor call-to-action.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/dcbs.jpg" alt="DCBS NGO website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">DCBS — NGO &amp; Community Platform</h4>
-                <p class="mt-1 text-sm text-muted">Programs, impact stats, partners and a donor CTA.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/amfi-wb-full.jpg" data-title="AMFI-WB — Industry Association Site" data-desc="Site for the Association of Microfinance Institutions, West Bengal: member directory, governance pages, events, sponsor showcase and a newsletter signup.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/amfi-wb.jpg" alt="AMFI-WB association website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">AMFI-WB — Industry Association Site</h4>
-                <p class="mt-1 text-sm text-muted">Members, governance, events and sponsor showcase.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/pathfinder-full.jpg" data-title="Pathfinder — EdTech Coaching Platform" data-desc="Coaching platform for JEE/NEET/board prep: program finder, mentor and topper highlights, live results counters, center locator and FAQ.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/pathfinder.jpg" alt="Pathfinder coaching platform screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Pathfinder — EdTech Coaching Platform</h4>
-                <p class="mt-1 text-sm text-muted">Program finder, results counters and center locator.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/eco-world-craft-full.jpg" data-title="Eco World Craft — B2B Export Catalog" data-desc="Export catalog site for eco-friendly water hyacinth fiber products: product ranges, custom branding options and a WhatsApp quick-contact flow.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/eco-world-craft.jpg" alt="Eco World Craft website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Eco World Craft — B2B Export Catalog</h4>
-                <p class="mt-1 text-sm text-muted">Product catalog with WhatsApp quick-contact flow.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/valueqwest-full.jpg" data-title="ValueQwest — Corporate Advisory Site" data-desc="Site for a supply chain advisory and training firm: service breakdown, client trust bar and testimonials for a global B2B audience.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/valueqwest.jpg" alt="ValueQwest corporate website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">ValueQwest — Corporate Advisory Site</h4>
-                <p class="mt-1 text-sm text-muted">Service breakdown with a global client trust bar.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/bas-full.jpg" data-title="Bengali Association Singapore — Community Portal" data-desc="Community association portal: events and Pujo pages, media coverage, membership signup and an online dues payment flow.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/bas.jpg" alt="Bengali Association Singapore website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Bengali Association Singapore</h4>
-                <p class="mt-1 text-sm text-muted">Events, membership and online dues payment.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/arshinagar-full.jpg" data-title="Arshinagar Shilpogram — Resort &amp; Farmhouse Booking" data-desc="Countryside retreat site: room booking widget, eco-friendly stay features, village experiences and a guest testimonial carousel.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/arshinagar.jpg" alt="Arshinagar Shilpogram resort website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Arshinagar Shilpogram — Resort Booking</h4>
-                <p class="mt-1 text-sm text-muted">Room booking widget and village experiences.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/hotel-eastern-plaza-full.jpg" data-title="Hotel Eastern Plaza — Hotel Booking Site" data-desc="Airport-area hotel site: room types, amenities, service highlights, gallery, guest testimonials and a WhatsApp/call booking flow.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/hotel-eastern-plaza.jpg" alt="Hotel Eastern Plaza website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Hotel Eastern Plaza</h4>
-                <p class="mt-1 text-sm text-muted">Room types, amenities and WhatsApp booking flow.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/transformationplus-full.jpg" data-title="Transformationplus — Tech Talent Platform" data-desc="Site for an on-demand IT and management talent firm: role finder, use cases, client logos and outcome-driven case studies.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/transformationplus.jpg" alt="Transformationplus website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Transformationplus</h4>
-                <p class="mt-1 text-sm text-muted">On-demand tech talent platform with client trust bar.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/a2z-solution-full.jpg" data-title="A2Z Solution — Device Repair Service Site" data-desc="Chip-level repair service site for mobiles, laptops and tablets: service booking, team profiles and customer reviews.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/a2z-solution.jpg" alt="A2Z Solution website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">A2Z Solution — Repair Service Site</h4>
-                <p class="mt-1 text-sm text-muted">Device repair booking with team and reviews.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/basu-basu-full.jpg" data-title="Basu &amp; Basu — Chartered Accountants" data-desc="Professional services site for a multi-city CA firm: service breakdown, partner info, client details and career listings.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/basu-basu.jpg" alt="Basu and Basu Chartered Accountants website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Basu &amp; Basu — Chartered Accountants</h4>
-                <p class="mt-1 text-sm text-muted">Professional services site for a multi-city CA firm.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/hitachi-ac-full.jpg" data-title="Hitachi AC Service Center — Booking Site" data-desc="AC installation, repair, re-installation and gas filling service site with working hours, service list and customer trust signals.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/hitachi-ac.jpg" alt="Hitachi AC Service Center website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Hitachi AC Service Center</h4>
-                <p class="mt-1 text-sm text-muted">AC install/repair service booking site.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/puja-cargo-full.jpg" data-title="Puja Cargo Packers and Movers" data-desc="Certified packers and movers site for Kolkata: domestic relocation services, service highlights and multiple contact CTAs.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/puja-cargo.jpg" alt="Puja Cargo Packers and Movers website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Puja Cargo Packers and Movers</h4>
-                <p class="mt-1 text-sm text-muted">Relocation service site with service highlights.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/uucpl-full.jpg" data-title="UUCPL — Loan Settlement Consultancy" data-desc="Legal and financial services site for a loan settlement consultancy: success stats, client ratings, success stories and consultation booking.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/uucpl.jpg" alt="UUCPL loan settlement consultancy website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">UUCPL — Loan Settlement Consultancy</h4>
-                <p class="mt-1 text-sm text-muted">Financial/legal services site with success stats.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/anagen-labs-full.jpg" data-title="Anagen Labs — Hair Care Product Site" data-desc="E-commerce landing page for a hair regrowth product: product showcase, feature highlights and a shop-now flow.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/anagen-labs.jpg" alt="Anagen Labs product website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Anagen Labs — Product Site</h4>
-                <p class="mt-1 text-sm text-muted">E-commerce landing page for a hair care product.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-full="img/projects/interior-decor-full.jpg" data-title="Interior Decor Solution — Design Services Site" data-desc="Interior design services site for Kolkata: concept design showcase, service breakdown and a get-started booking flow.">
-              <div class="aspect-[16/10] overflow-hidden">
-                <img src="img/projects/interior-decor.jpg" alt="Interior Decor Solution website screenshot" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-105" loading="lazy" />
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Interior Decor Solution</h4>
-                <p class="mt-1 text-sm text-muted">Interior design services site for Kolkata.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/we-been-knew-full.jpg" data-title="We Been Knew — Live Show Ticketing Site" data-desc="Event site for a live theatrical show: seat reservations, cast &amp; creative team pages and media coverage.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/we-been-knew.jpg" alt="We Been Knew website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">We Been Knew</h4>
-                <p class="mt-1 text-sm text-muted">Live show ticketing &amp; event site.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/ida-mortgage-full.jpg" data-title="IDA — Dallas Mortgage Broker Site" data-desc="Site for a Dallas mortgage brokerage: home purchase and refinance flows, rate comparison and lead capture.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/ida-mortgage.jpg" alt="IDA Dallas mortgage broker website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">IDA — Mortgage Broker Site</h4>
-                <p class="mt-1 text-sm text-muted">Dallas mortgage brokerage with lead capture.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/coastal-cleans-full.jpg" data-title="Coastal Cleans — Cleveland Cleaning Company" data-desc="Site for a Cleveland, Ohio cleaning company: service breakdown, appointment booking and contact flow.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/coastal-cleans.jpg" alt="Coastal Cleans website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Coastal Cleans</h4>
-                <p class="mt-1 text-sm text-muted">Cleveland cleaning company booking site.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/52-racing-team-full.jpg" data-title="52 Racing Team — Motorsport Team Site" data-desc="Site for a competitive motorsport racing team: riders, race calendar, news &amp; events and sponsor gallery.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/52-racing-team.jpg" alt="52 Racing Team website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">52 Racing Team</h4>
-                <p class="mt-1 text-sm text-muted">Motorsport team site with race calendar.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/quebec-plomberie-full.jpg" data-title="Quebec Plomberie et Drain — Plumbing Service Site" data-desc="Bilingual plumbing service site for Montreal &amp; Laval: service list, estimate requests and location info.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/quebec-plomberie.jpg" alt="Quebec Plomberie et Drain website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Quebec Plomberie et Drain</h4>
-                <p class="mt-1 text-sm text-muted">Bilingual plumbing service site (Montreal/Laval).</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/statler-protective-full.jpg" data-title="Statler Protective Services — Security Site" data-desc="Site for a contract security and investigations firm: services, consulting, bid requests and state licensing info.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/statler-protective.jpg" alt="Statler Protective Services website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Statler Protective Services</h4>
-                <p class="mt-1 text-sm text-muted">Contract security &amp; investigations site.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/amazingmd-full.jpg" data-title="Amazingmd — E-commerce Site" data-desc="E-commerce storefront: category browsing, promotions bar, rewards program and a streamlined checkout flow.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/amazingmd.jpg" alt="Amazingmd website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Amazingmd</h4>
-                <p class="mt-1 text-sm text-muted">E-commerce storefront with rewards program.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/inner-dojo-full.jpg" data-title="Inner Dojo Retreats — Wellness Retreat Site" data-desc="Booking site for a mind-body wellness retreat: events, method breakdown, testimonials and booking flow.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/inner-dojo.jpg" alt="Inner Dojo Retreats website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Inner Dojo Retreats</h4>
-                <p class="mt-1 text-sm text-muted">Wellness retreat booking site.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/medica-weightloss-full.jpg" data-title="Medica Weight Loss — Telehealth Site" data-desc="Telehealth e-commerce site for prescription weight-loss medication: eligibility check, plans and online ordering.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/medica-weightloss.jpg" alt="Medica Weight Loss website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Medica Weight Loss</h4>
-                <p class="mt-1 text-sm text-muted">Telehealth site for weight-loss medication.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/maha-expo-full.jpg" data-title="Maha Expo — Solid Surface Repair Site" data-desc="Site for a certified solid surface repair and fabrication company: services, gallery and consultation requests.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/maha-expo.jpg" alt="Maha Expo website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Maha Expo</h4>
-                <p class="mt-1 text-sm text-muted">Solid surface repair &amp; fabrication site.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/hostel-kc-full.jpg" data-title="The Hostel KC — Hostel Booking Site" data-desc="Booking site for an affordable Kansas City hostel: room availability, check-in/out dates and online booking.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/hostel-kc.jpg" alt="The Hostel KC website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">The Hostel KC</h4>
-                <p class="mt-1 text-sm text-muted">Kansas City hostel booking site.</p>
-              </div>
-            </button>
-
-            <button type="button" class="work-card reveal card group overflow-hidden text-left transition-all hover:-translate-y-1 hover:border-brand-400/50" data-locked="true" data-full="img/projects/velocity-connect-full.jpg" data-title="Velocity Connect — Sales Recruiting Site" data-desc="Recruiting site for a door-to-door sales &amp; telecom company: role highlights, agent verification and lead forms.">
-              <div class="relative aspect-[16/10] overflow-hidden">
-                <img src="img/projects/velocity-connect.jpg" alt="Velocity Connect website screenshot" class="locked-thumb h-full w-full object-cover object-top" loading="lazy" />
-                <div class="absolute inset-0 flex items-center justify-center bg-ink/50">
-                  <span class="inline-flex items-center gap-2 rounded-full border border-border bg-surface-2/90 px-4 py-2 text-xs font-semibold text-heading"><i class="fa-solid fa-lock"></i> Protected</span>
-                </div>
-              </div>
-              <div class="p-5">
-                <h4 class="font-semibold text-heading">Velocity Connect</h4>
-                <p class="mt-1 text-sm text-muted">Sales recruiting &amp; telecom services site.</p>
-              </div>
-            </button>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Lightbox -->
-    <div id="work-lightbox" class="fixed inset-0 z-[100] hidden items-center justify-center bg-ink/90 p-4 backdrop-blur sm:p-8" role="dialog" aria-modal="true" aria-labelledby="work-lightbox-title">
-      <button type="button" id="work-lightbox-close" aria-label="Close" class="absolute right-4 top-4 grid h-10 w-10 place-items-center rounded-full border border-border bg-surface-2 text-heading sm:right-8 sm:top-8">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <div class="flex max-h-[85vh] w-full max-w-3xl flex-col overflow-hidden rounded-2xl border border-border bg-surface-2">
-        <div class="border-b border-border p-6">
-          <h3 id="work-lightbox-title" class="text-lg font-semibold text-heading"></h3>
-          <p id="work-lightbox-desc" class="mt-2 text-sm text-body"></p>
-          <p id="work-lightbox-hint" class="mt-2 text-xs text-muted"><i class="fa-solid fa-arrows-up-down"></i> Scroll to see the full page</p>
-        </div>
-
-        <div id="work-lightbox-gate" class="hidden flex-col items-center justify-center gap-4 p-10 text-center">
-          <div class="grid h-14 w-14 place-items-center rounded-full bg-brand-500/10 text-brand-400">
-            <i class="fa-solid fa-lock text-2xl"></i>
-          </div>
-          <p class="max-w-xs text-sm text-body">This project screenshot is password protected. Enter the password to view it.</p>
-          <form id="work-lightbox-form" class="flex w-full max-w-xs gap-2">
-            <input id="work-lightbox-password" type="password" placeholder="Password" autocomplete="off" class="w-full flex-1 rounded-full border border-border bg-surface-3/70 px-4 py-2 text-sm text-heading placeholder:text-muted focus:border-brand-400 focus:outline-none" />
-            <button type="submit" class="btn-primary !px-5 !py-2 text-sm">Unlock</button>
-          </form>
-          <p id="work-lightbox-error" class="hidden text-xs text-red-400">Incorrect password. Try again.</p>
-        </div>
-
-        <div id="work-lightbox-imgwrap" class="overflow-auto">
-          <img id="work-lightbox-img" src="" alt="" class="w-full" />
-        </div>
-      </div>
-    </div>
-
-    <!-- Contact -->
-    <section id="contact" class="border-t border-border py-24">
-      <div class="container-page">
-        <div class="reveal max-w-2xl">
-          <span class="section-eyebrow">Contact</span>
-          <h2 class="section-heading">Let's work together</h2>
-          <p class="mt-4 text-body">I'm an immediate joiner, open to full-time and freelance opportunities. Reach out and I'll get back to you promptly.</p>
-        </div>
-
-        <div class="reveal mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <a href="tel:+919123040509" class="card p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50">
-            <i class="fa-solid fa-phone text-xl text-brand-400"></i>
-            <p class="mt-3 text-sm text-muted">Phone</p>
-            <p class="mt-1 font-semibold text-heading">+91 91230 40509</p>
-          </a>
-          <a href="mailto:anirbansil03@gmail.com" class="card p-6 transition-all hover:-translate-y-1 hover:border-brand-400/50">
-            <i class="fa-solid fa-envelope text-xl text-brand-400"></i>
-            <p class="mt-3 text-sm text-muted">Email</p>
-            <p class="mt-1 text-sm font-semibold text-heading sm:text-base">anirbansil03@<wbr>gmail.com</p>
-          </a>
-          <div class="card p-6">
-            <i class="fa-solid fa-location-dot text-xl text-brand-400"></i>
-            <p class="mt-3 text-sm text-muted">Location</p>
-            <p class="mt-1 font-semibold text-heading">Kolkata, West Bengal, India</p>
-          </div>
-          <div class="card p-6">
-            <i class="fa-solid fa-circle-check text-xl text-brand-400"></i>
-            <p class="mt-3 text-sm text-muted">Notice Period</p>
-            <p class="mt-1 font-semibold text-heading">Immediate Joiner</p>
-          </div>
-        </div>
-
-        <div class="reveal mt-10 flex flex-wrap items-center gap-4">
-          <a href="mailto:anirbansil03@gmail.com" class="btn-primary">
-            <i class="fa-solid fa-paper-plane"></i> Email Me
-          </a>
-          <a href="https://www.linkedin.com/in/anirbansil03/" target="_blank" rel="noopener" class="btn-outline">
-            <i class="fa-brands fa-linkedin-in"></i> LinkedIn
-          </a>
-          <a href="https://github.com/anirbansil" target="_blank" rel="noopener" class="btn-outline">
-            <i class="fa-brands fa-github"></i> GitHub
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="border-t border-border py-10">
-    <div class="container-page flex flex-col items-center justify-between gap-4 sm:flex-row">
-      <p class="text-sm text-muted">© <span id="year"></span> Anirban Sil. All rights reserved.</p>
-      <div class="flex items-center gap-4 text-muted">
-        <a href="https://www.linkedin.com/in/anirbansil03/" target="_blank" rel="noopener" class="hover:text-heading" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-        <a href="https://github.com/anirbansil" target="_blank" rel="noopener" class="hover:text-heading" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="https://www.facebook.com/anirban.sil.378" target="_blank" rel="noopener" class="hover:text-heading" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-        <a href="https://www.instagram.com/anirbansil03" target="_blank" rel="noopener" class="hover:text-heading" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-      </div>
-      <a href="#home" class="text-sm text-muted hover:text-heading">Back to top <i class="fa-solid fa-arrow-up"></i></a>
-    </div>
-  </footer>
-
-  <script src="js/main.js" defer></script>
-</body>
+    <script src="js/main.js" defer></script>
+  </body>
 </html>
